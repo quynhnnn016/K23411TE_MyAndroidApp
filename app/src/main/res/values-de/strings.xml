@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">K23411TEApp</string>
+    <string name="str_university">Universität für Wirtschaft und Recht</string>
+    <string name="str_your_major">Zeigen Sie Ihr Hauptfach</string>
+    <string name="str_my_major">E-commerce!!!</string>
+    <string name="str_role_administrator">Administrator</string>
+    <string name="str_role_employee">Employee</string>
+</resources>

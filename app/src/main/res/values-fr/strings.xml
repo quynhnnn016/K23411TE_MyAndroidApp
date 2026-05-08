@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">K23411TEApp</string>
+    <string name="str_university">Université d\'économie et de droit</string>
+    <string name="str_your_major">Montrez votre majeure</string>
+    <string name="str_my_major">Commerce électronique!!!</string>
+    <string name="str_role_administrator">Administrator</string>
+    <string name="str_role_employee">Employee</string>
+</resources>
