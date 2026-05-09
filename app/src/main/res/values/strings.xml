@@ -18,6 +18,20 @@
     <string name="str_mminus">M-</string>
     <string name="str_ms">MS</string>
     <string name="str_m">M</string>
+    <string name="str_percent">%</string>
+    <string name="str_ce">CE</string>
+    <string name="str_c">C</string>
+    <string name="str_del">⌫</string>
+    <string name="str_one_over_x">¹/ₓ</string>
+    <string name="str_x_squared">x²</string>
+    <string name="str_sqrt_x">²√x</string>
+    <string name="str_divide">÷</string>
+    <string name="str_multiply">×</string>
+    <string name="str_minus">−</string>
+    <string name="str_plus">+</string>
+    <string name="str_plus_minus">±</string>
+    <string name="str_dot">.</string>
+    <string name="str_equal">=</string>
     <string name="str_open">Open Calculator App</string>
     <string name="str_save_login_infor">Save login information</string>
     <string name="str_login_role">Login Role</string>

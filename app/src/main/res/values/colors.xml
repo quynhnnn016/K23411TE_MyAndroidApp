@@ -6,4 +6,9 @@
     <color name="yellow">#EDDC42</color>
     <color name="gray">#999890</color>
     <color name="blue">#49E9D8</color>
+    <color name="bg_color">#1F1F1F</color>
+    <color name="btn_bg">#323232</color>
+    <color name="btn_op_bg">#3B3B3B</color>
+    <color name="accent_blue">#76B9ED</color>
+    <color name="text_white">#FFFFFF</color>
 </resources>
