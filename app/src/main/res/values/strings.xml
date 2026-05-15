@@ -41,4 +41,21 @@
     <string name="str_confirm_exit_message">Are you sure you want to exit?</string>
     <string name="str_confirm_exit_yes">YES</string>
     <string name="str_confirm_exit_no">NO</string>
+    <string name="str_confirm_exit">Are you sure you want to exit?</string>
+    <string name="str_id">Id:</string>
+    <string name="str_name">Name:</string>
+    <string name="str_phone">Phone:</string>
+    <string name="btnSave">Save</string>
+    <string name="btnClear">Clear</string>
+    <string name="btnExit">Exit</string>
+    <string name="btnDelete">Delete</string>
+    <string name="msg_input_id_name">Vui lòng nhập ID và Tên!</string>
+    <string name="msg_updated_employee">Đã cập nhật nhân viên %s</string>
+    <string name="msg_added_employee">Đã thêm nhân viên mới!</string>
+    <string name="msg_select_to_delete">Vui lòng chọn nhân viên để xóa!</string>
+    <string name="msg_confirm_delete_title">Xác nhận xóa</string>
+    <string name="msg_confirm_delete_content">Bạn có thực sự muốn xóa nhân viên [%s] không?</string>
+    <string name="msg_deleted_success">Đã xóa thành công nhân viên %s</string>
+    <string name="str_yes">Có</string>
+    <string name="str_no">Không</string>
 </resources>

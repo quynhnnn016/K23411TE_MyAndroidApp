@@ -109,7 +109,7 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnPercent"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -119,7 +119,7 @@
                 android:text="@string/str_percent"
                 android:textColor="@color/text_white" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnCE"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -129,7 +129,7 @@
                 android:text="@string/str_ce"
                 android:textColor="@color/text_white" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnC"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -139,7 +139,7 @@
                 android:text="@string/str_c"
                 android:textColor="@color/text_white" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnDel"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -155,7 +155,7 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn1DivisionX"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -165,7 +165,7 @@
                 android:text="@string/str_one_over_x"
                 android:textColor="@color/text_white" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnXPlusX"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -175,7 +175,7 @@
                 android:text="@string/str_x_squared"
                 android:textColor="@color/text_white" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnSqrt"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -185,7 +185,7 @@
                 android:text="@string/str_sqrt_x"
                 android:textColor="@color/text_white" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnDivision"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -203,7 +203,7 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn7"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -215,7 +215,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn8"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -227,7 +227,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn9"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -239,7 +239,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnMultip"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -257,7 +257,7 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn4"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -269,7 +269,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn5"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -281,7 +281,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn6"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -293,7 +293,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnMinus"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -311,7 +311,7 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn1"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -323,7 +323,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn2"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -335,7 +335,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn3"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -347,7 +347,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnPlus"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -365,7 +365,7 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnPlusAndMinus"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -375,7 +375,7 @@
                 android:text="@string/str_plus_minus"
                 android:textColor="@color/text_white" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btn0"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -387,7 +387,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnDot"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"
@@ -398,7 +398,7 @@
                 android:textColor="@color/text_white"
                 android:textStyle="bold" />
 
-            <Button
+            <com.google.android.material.button.MaterialButton app:cornerRadius="24dp"
                 android:id="@+id/btnCalculate"
                 style="?attr/materialButtonStyle"
                 android:layout_width="match_parent"

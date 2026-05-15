@@ -25,6 +25,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.K23411TEApp">
         <activity
+            android:name=".EmployeeAdvancedMainActivity"
+            android:exported="false" />
+        <activity
             android:name=".EmployeeManagementActivity"
             android:exported="false" />
         <activity

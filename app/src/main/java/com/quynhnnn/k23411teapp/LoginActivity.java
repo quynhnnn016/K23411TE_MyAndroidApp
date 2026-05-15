@@ -72,7 +72,7 @@ public class LoginActivity extends AppCompatActivity {
             }
             else
             {
-                Intent intent = new Intent(LoginActivity.this, EmployeeManagementActivity.class);
+                Intent intent = new Intent(LoginActivity.this, EmployeeAdvancedMainActivity.class);
                 startActivity(intent);
             }
             txtMessage.setText(getString(R.string.str_login_successful));

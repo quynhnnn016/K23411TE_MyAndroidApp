@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Màu khi được chọn (Activated) -->
+    <item android:state_activated="true" android:drawable="@color/btn_op_bg" />
+    <!-- Màu khi nhấn vào (Pressed) -->
+    <item android:state_pressed="true" android:drawable="@color/btn_bg" />
+    <!-- Mặc định trong suốt -->
+    <item android:drawable="@android:color/transparent" />
+</selector>

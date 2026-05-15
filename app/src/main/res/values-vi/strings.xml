@@ -42,4 +42,12 @@
     <string name="str_confirm_exit_message">Bạn có muốn thoát không?</string>
     <string name="str_confirm_exit_yes">Có</string>
     <string name="str_confirm_exit_no">Không</string>
+    <string name="str_confirm_exit">Are you sure you want to exit?</string>
+    <string name="str_id">Id:</string>
+    <string name="str_name">Name:</string>
+    <string name="str_phone">Phone:</string>
+    <string name="btnSave">Save:</string>
+    <string name="btnClear">Clear</string>
+    <string name="btnExit">Exit</string>
+    <string name="btnDelete">Delete</string>
 </resources>
