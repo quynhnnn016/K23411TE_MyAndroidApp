@@ -58,4 +58,76 @@
     <string name="msg_deleted_success">Đã xóa thành công nhân viên %s</string>
     <string name="str_yes">Có</string>
     <string name="str_no">Không</string>
+    <string name="str_all">All</string>
+    <string name="str_department">Department</string>
+    <string name="str_employees">Employee(s):</string>
+    <string name="str_dept_accounting">Accounting Dept</string>
+    <string name="str_dept_hr">Human Resources Dept</string>
+    <string name="str_dept_admin">Administration Dept</string>
+    <string name="str_birthplace">Birth Place:</string>
+    <string name="str_order_management">Order Management</string>
+    <string name="str_from_date">From Date:</string>
+    <string name="str_to_date">To Date:</string>
+    <string name="btn_filter">Filter</string>
+    <string name="str_order_status_all">All</string>
+    <string name="str_order_status_completed">Completed</string>
+    <string name="str_order_status_not_payment">Not Payment</string>
+    <string name="str_order_status_on_going_logistic">On-going Logistic</string>
+    <string name="str_order_status_customer_complain">Customer Complain</string>
+    <string name="str_category_management">Category Management</string>
+    <string name="str_category">New Category</string>
+    <string name="str_category_statistic">Category Statistic</string>
+    <string name="str_category_id">Category ID:</string>
+    <string name="str_category_name">Category Name</string>
+    <string name="str_category_description">Category Description</string>
+    <string name="str_mycontact_management">My Contact Management</string>
+    <string name="str_phone_income">Phone Income</string>
+    <string name="str_date_delivery">Date Delivery</string>
+    <string name="str_message_body">Message Body</string>
+    <string name="str_sms_spyware">SMS Spyware</string>
+    <string name="str_number_of_button">Number of Button</string>
+    <string name="str_create_button">Create Button</string>
+    <string name="str_multithreading_demo">Multi Threading Demo</string>
+    <string name="str_number_of_product">Number Product</string>
+    <string name="str_download_product">DOWNLOAD PRODUCT</string>
+    <string-array name="arr_province">
+        <item>An Giang</item>
+        <item>Bắc Thái</item>
+        <item>Bến Tre</item>
+        <item>Bình Trị Thiên</item>
+        <item>Cao Lạng</item>
+        <item>Cửu Long</item>
+        <item>Đắc Lắc</item>
+        <item>Đồng Nai</item>
+        <item>Đồng Tháp</item>
+        <item>Gia Lai - Kon Tum</item>
+        <item>Hà Bắc</item>
+        <item>Hà Nam Ninh</item>
+        <item>Hà Sơn Bình</item>
+        <item>Hà Tuyên</item>
+        <item>Hải Hưng</item>
+        <item>Hậu Giang</item>
+        <item>Hoàng Liên Sơn</item>
+        <item>Kiên Giang</item>
+        <item>Lai Châu</item>
+        <item>Lâm Đồng</item>
+        <item>Long An</item>
+        <item>Minh Hải</item>
+        <item>Nghệ Tĩnh</item>
+        <item>Nghĩa Bình</item>
+        <item>Phú Khánh</item>
+        <item>Quảng Nam - Đà Nẵng</item>
+        <item>Sông Bé</item>
+        <item>Sơn La</item>
+        <item>Tây Ninh</item>
+        <item>Thái Bình</item>
+        <item>Thanh Hóa</item>
+        <item>Thuận Hải</item>
+        <item>Tiền Giang</item>
+        <item>Vĩnh Phú</item>
+        <item>Đặc khu Vũng Tàu - Côn Đảo</item>
+        <item>Hà Nội</item>
+        <item>Hải Phòng</item>
+        <item>TP. Hồ Chí Minh</item>
+    </string-array>
 </resources>

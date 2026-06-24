@@ -5,5 +5,11 @@
     <string name="str_your_major">Zeigen Sie Ihr Hauptfach</string>
     <string name="str_my_major">E-commerce!!!</string>
     <string name="str_role_administrator">Administrator</string>
-    <string name="str_role_employee">Employee</string>
+    <string name="str_role_employee">Mitarbeiter</string>
+    <string name="str_all">Alle</string>
+    <string name="str_department">Abteilung</string>
+    <string name="str_employees">Mitarbeiter:</string>
+    <string name="str_dept_accounting">Buchhaltungsabteilung</string>
+    <string name="str_dept_hr">Personalabteilung</string>
+    <string name="str_dept_admin">Verwaltungsabteilung</string>
 </resources>

@@ -5,5 +5,11 @@
     <string name="str_your_major">Montrez votre majeure</string>
     <string name="str_my_major">Commerce électronique!!!</string>
     <string name="str_role_administrator">Administrator</string>
-    <string name="str_role_employee">Employee</string>
+    <string name="str_role_employee">Employé</string>
+    <string name="str_all">Tout</string>
+    <string name="str_department">Département</string>
+    <string name="str_employees">Employé(s):</string>
+    <string name="str_dept_accounting">Service Comptabilité</string>
+    <string name="str_dept_hr">Service Ressources Humaines</string>
+    <string name="str_dept_admin">Service Administration</string>
 </resources>

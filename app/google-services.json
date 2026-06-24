@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "5917726967",
+    "firebase_url": "https://learnfirebase-6e16a-default-rtdb.firebaseio.com",
+    "project_id": "learnfirebase-6e16a",
+    "storage_bucket": "learnfirebase-6e16a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5917726967:android:0123c2af5dfa7a187cdbf2",
+        "android_client_info": {
+          "package_name": "com.quynhnnn.k23411teapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN4UnPLC5lGMlkI7epFYqHs3Wa_XgYMwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

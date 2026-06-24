@@ -3,6 +3,7 @@ package com.quynhnnn.k23411teapp;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
@@ -11,7 +12,11 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.quynhnnn.models.UserAccount;
+
 public class MainActivity extends AppCompatActivity {
+
+    TextView txtWelcome;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -23,6 +28,19 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        
+        addView();
+    }
+    private void addView() {
+        txtWelcome = findViewById(R.id.txtWelcome);
+        //Step 1: get Intent from login
+        Intent intent = getIntent();
+        //Step 2: get data from Intent
+        UserAccount  acc = (UserAccount) intent.getSerializableExtra("UserAccount");
+        if(acc!=null)
+        {
+            txtWelcome.setText(acc.toString());
+        }
     }
 
     public void say_hello(View view) {
@@ -44,6 +62,42 @@ public class MainActivity extends AppCompatActivity {
 
     public void openCalculatorApp(View view) {
         Intent intent=new Intent(MainActivity.this, CalculatorActivity.class);
+        startActivity(intent);
+    }
+
+    public void openOrderManagement(View view) {
+        Intent intent=new Intent(MainActivity.this, OrderManagementActivity.class);
+        startActivity(intent);
+
+    }
+
+    public void openCategoryManagement(View view) {
+        Intent intent=new Intent(MainActivity.this, CategoryActivity.class);
+        startActivity(intent);
+    }
+
+    public void openMyContactManagement(View view) {
+        Intent intent = new Intent(MainActivity.this, MyContactActivity.class);
+        startActivity(intent);
+    }
+
+    public void openSmsSpyware(View view) {
+        Intent intent = new Intent(MainActivity.this, SMSSpywareActivity.class);
+        startActivity(intent);
+    }
+
+    public void openMultiThreadObjectDemo(View view) {
+        Intent intent = new Intent(MainActivity.this, MultiThreadObjectActivity.class);
+        startActivity(intent);
+    }
+
+    public void openWeatherApp(View view) {
+        Intent intent = new Intent(MainActivity.this, ProvinceActivity.class);
+        startActivity(intent);
+    }
+
+    public void openFirebaseContactDemo(View view) {
+        Intent intent = new Intent(MainActivity.this, FirebaseContactActivity.class);
         startActivity(intent);
     }
 }

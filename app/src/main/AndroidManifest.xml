@@ -14,6 +14,11 @@
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.READ_CALL_LOG" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
 
     <application
         android:allowBackup="true"
@@ -23,7 +28,41 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.K23411TEApp">
+        android:theme="@style/Theme.K23411TEApp"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".FirebaseContactDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FirebaseContactActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MultiThreadObjectActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MultiThreadActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SMSSpywareActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyContactActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CategoryNewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OrderManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddEmployeeActivity"
+            android:exported="false" />
         <activity
             android:name=".EmployeeAdvancedMainActivity"
             android:exported="false" />
@@ -48,6 +87,12 @@
         <activity
             android:name=".MainActivity"
             android:exported="true" />
+        <activity
+            android:name=".ProvinceActivity"
+            android:exported="true" />
+        <activity
+            android:name=".WeatherDetailActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

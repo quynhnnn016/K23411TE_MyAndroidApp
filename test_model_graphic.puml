@@ -1,0 +1,181 @@
+@startuml
+class com.quynhnnn.models.Customer {
+- String customerId
+- String cusName
+- String phone
+- String email
+- Date birthday
+- String address
++ String getCustomerId()
++ void setCustomerId(String)
++ String getCusName()
++ void setCusName(String)
++ String getPhone()
++ void setPhone(String)
++ String getEmail()
++ void setEmail(String)
++ Date getBirthday()
++ void setBirthday(Date)
++ String getAddress()
++ void setAddress(String)
++ String toString()
+}
+
+
+class com.quynhnnn.models.Employee {
+- String id
+- String name
+- String phone
+- String address
++ String getAddress()
++ void setAddress(String)
++ String getId()
++ void setId(String)
++ String getName()
++ void setName(String)
++ String getPhone()
++ void setPhone(String)
++ String toString()
+}
+
+
+class com.quynhnnn.models.Product {
+- String productId
+- String productName
+- int quantity
+- double price
+- double coupon
+- double VAT
+- String cateId
++ String getProductId()
++ void setProductId(String)
++ String getProductName()
++ void setProductName(String)
++ int getQuantity()
++ void setQuantity(int)
++ double getPrice()
++ void setPrice(double)
++ double getCoupon()
++ void setCoupon(double)
++ double getVAT()
++ void setVAT(double)
++ String getCateId()
++ void setCateId(String)
++ String toString()
+}
+
+
+class com.quynhnnn.models.Department {
+- String departmentId
+- String departmentName
+- ArrayList<Employee> listOfEmployee
++ void addEmployee(Employee)
++ void addListEmployee(ArrayList<Employee>)
++ ArrayList<Employee> getListOfEmployee()
++ String getDepartmentId()
++ void setDepartmentId(String)
++ String getDepartmentName()
++ void setDepartmentName(String)
++ String toString()
+}
+
+
+class com.quynhnnn.models.OrderDetail {
+- String orderDetailId
+- String orderId
+- String productId
+- int quantity
+- double price
+- String coupon
+- double VAT
++ String getOrderDetailId()
++ void setOrderDetailId(String)
++ String getOrderId()
++ void setOrderId(String)
++ String getProductId()
++ void setProductId(String)
++ int getQuantity()
++ void setQuantity(int)
++ double getPrice()
++ void setPrice(double)
++ String getCoupon()
++ void setCoupon(String)
++ double getVAT()
++ void setVAT(double)
++ String toString()
+}
+
+
+class com.quynhnnn.models.UserAccount {
+- String username
+- String password
+- String email
+- String displayName
+- boolean saved
++ String getUsername()
++ void setUsername(String)
++ String getPassword()
++ void setPassword(String)
++ String getEmail()
++ void setEmail(String)
++ String getDisplayName()
++ void setDisplayName(String)
++ boolean isSaved()
++ void setSaved(boolean)
++ String toString()
+}
+
+
+class com.quynhnnn.models.Order {
+- String orderId
+- String customerId
+- String employeeId
+- Date orderDate
++ String getOrderId()
++ void setOrderId(String)
++ String getCustomerId()
++ void setCustomerId(String)
++ String getEmployeeId()
++ void setEmployeeId(String)
++ Date getOrderDate()
++ void setOrderDate(Date)
++ String toString()
+}
+
+
+class com.quynhnnn.models.Category {
+- String categoryId
+- String categoryName
+- String description
++ String getCategoryId()
++ void setCategoryId(String)
++ String getCategoryName()
++ void setCategoryName(String)
++ String getDescription()
++ void setDescription(String)
++ String toString()
+}
+
+
+class com.quynhnnn.models.DataWarehouse {
++ {static} ArrayList<Category> getCategories()
++ {static} ArrayList<Product> getProducts()
++ {static} ArrayList<Employee> getEmployees()
++ {static} ArrayList<Customer> getCustomers()
++ {static} ArrayList<Order> getOrders()
+}
+
+class com.quynhnnn.models.ListUserAccount {
++ {static} ArrayList<UserAccount> getUserAccount()
++ {static} UserAccount login(String,String)
+}
+
+
+
+java.io.Serializable <|.. com.quynhnnn.models.Customer
+java.io.Serializable <|.. com.quynhnnn.models.Employee
+java.io.Serializable <|.. com.quynhnnn.models.Product
+java.io.Serializable <|.. com.quynhnnn.models.OrderDetail
+java.io.Serializable <|.. com.quynhnnn.models.UserAccount
+java.io.Serializable <|.. com.quynhnnn.models.Order
+@enduml

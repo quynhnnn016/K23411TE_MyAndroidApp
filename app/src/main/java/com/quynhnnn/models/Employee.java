@@ -2,10 +2,27 @@ package com.quynhnnn.models;
 
 import androidx.annotation.NonNull;
 
-public class Employee {
+import java.io.Serializable;
+
+public class Employee implements Serializable {
     private String id;
     private String name;
+
+    public Employee(String id, String name, String phone, String address) {
+        this(id, name, phone);
+        this.address = address;
+    }
+
     private String phone;
+    private String address;
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
 
     // Constructor đầy đủ đối số
     public Employee(String id, String name, String phone) {
