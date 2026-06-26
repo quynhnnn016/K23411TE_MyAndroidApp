@@ -146,6 +146,16 @@
                     app:strokeColor="@color/white" />
             </LinearLayout>
 
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnClientLogin"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:onClick="openClientLogin"
+                android:text="ĐĂNG NHẬP KHÁCH HÀNG"
+                app:cornerRadius="12dp"
+                app:backgroundTint="#FF9800"/>
+
             <TextView
                 android:id="@+id/txtMessage"
                 android:layout_width="match_parent"

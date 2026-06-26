@@ -155,7 +155,7 @@ public class LoginActivity extends AppCompatActivity {
                         Intent intent = new Intent(LoginActivity.this, MainActivity.class);
                         intent.putExtra("UserAccount", acc);
                         startActivity(intent);
-                    } else {
+                    } else if (radEmployee.isChecked()) {
                         Intent intent = new Intent(LoginActivity.this, EmployeeAdvancedMainActivity.class);
                         startActivity(intent);
                     }
@@ -181,7 +181,7 @@ public class LoginActivity extends AppCompatActivity {
                 if (radAdministrator.isChecked()) {
                     Intent intent = new Intent(LoginActivity.this, MainActivity.class);
                     startActivity(intent);
-                } else {
+                } else if (radEmployee.isChecked()) {
                     Intent intent = new Intent(LoginActivity.this, EmployeeAdvancedMainActivity.class);
                     startActivity(intent);
                 }
@@ -234,5 +234,10 @@ public class LoginActivity extends AppCompatActivity {
     protected void onPause() {
         super.onPause();
         unregisterReceiver(internetStateReceiver);
+    }
+
+    public void openClientLogin(View view) {
+        Intent intent = new Intent(LoginActivity.this, ClientLoginActivity.class);
+        startActivity(intent);
     }
 }

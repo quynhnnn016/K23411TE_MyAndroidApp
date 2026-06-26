@@ -54,6 +54,10 @@ public class DataWarehouse {
         products.add(new Product("p16", "Xúc xích Đức", 45, 65000, 0.1, 0.1, categories.get(3).getCategoryId()));
         products.add(new Product("p20", "Sủi cảo tôm", 30, 75000, 0.05, 0.1, categories.get(3).getCategoryId()));
 
+        for (Product p : products) {
+            p.setImageUrl("https://picsum.photos/seed/" + p.getProductId() + "/300/300");
+        }
+
         return products;
     }
 

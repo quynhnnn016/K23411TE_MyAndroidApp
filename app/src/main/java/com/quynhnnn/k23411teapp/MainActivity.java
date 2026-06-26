@@ -13,6 +13,10 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.quynhnnn.models.UserAccount;
+import com.google.firebase.database.DatabaseReference;
+import com.google.firebase.database.FirebaseDatabase;
+import com.quynhnnn.models.Customer;
+import com.quynhnnn.models.DataWarehouse;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -99,5 +103,18 @@ public class MainActivity extends AppCompatActivity {
     public void openFirebaseContactDemo(View view) {
         Intent intent = new Intent(MainActivity.this, FirebaseContactActivity.class);
         startActivity(intent);
+    }
+
+    public void openSalesStatistics(View view) {
+        Intent intent = new Intent(MainActivity.this, SalesStatisticsActivity.class);
+        startActivity(intent);
+    }
+
+    public void syncCustomersToFirebase(View view) {
+        DatabaseReference customersRef = FirebaseDatabase.getInstance().getReference("customers");
+        for (Customer c : DataWarehouse.getCustomers()) {
+            customersRef.child(c.getCustomerId()).setValue(c);
+        }
+        Toast.makeText(this, "Đã đồng bộ khách hàng lên Firebase!", Toast.LENGTH_SHORT).show();
     }
 }

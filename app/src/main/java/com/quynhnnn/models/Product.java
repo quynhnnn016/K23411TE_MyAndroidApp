@@ -10,6 +10,7 @@ public class Product implements Serializable {
     private double coupon;
     private double VAT;
     private String cateId;
+    private String imageUrl;
 
     public Product() {
     }
@@ -78,6 +79,14 @@ public class Product implements Serializable {
 
     public void setCateId(String cateId) {
         this.cateId = cateId;
+    }
+
+    public String getImageUrl() {
+        return imageUrl;
+    }
+
+    public void setImageUrl(String imageUrl) {
+        this.imageUrl = imageUrl;
     }
 
     @Override

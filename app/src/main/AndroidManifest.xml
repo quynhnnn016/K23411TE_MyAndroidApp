@@ -93,6 +93,18 @@
         <activity
             android:name=".WeatherDetailActivity"
             android:exported="false" />
+        <activity
+            android:name=".ClientLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ClientMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SalesStatisticsActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

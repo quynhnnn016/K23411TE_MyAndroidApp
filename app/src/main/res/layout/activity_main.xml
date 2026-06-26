@@ -196,6 +196,23 @@
                     android:onClick="openFirebaseContactDemo"
                     android:text="FIREBASE REALTIME DEMO" />
 
+                <Button
+                    android:id="@+id/btnSalesStatistics"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:onClick="openSalesStatistics"
+                    android:text="THỐNG KÊ DOANH SỐ" />
+
+                <Button
+                    android:id="@+id/btnSyncCustomers"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:onClick="syncCustomersToFirebase"
+                    android:text="ĐỒNG BỘ KHÁCH HÀNG LÊN FIREBASE"
+                    app:backgroundTint="#4CAF50"/>
+
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
